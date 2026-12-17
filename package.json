@@ -1,0 +1,19 @@
+{
+  "name": "whatsappbot",
+  "version": "1.0.0",
+  "description": "WhatsApp Bot Builder - Create custom WhatsApp bots without coding",
+  "type": "commonjs",
+  "scripts": {
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "dev": "echo 'Start server: cd server && npm run dev' && echo 'Start client: cd client && npm run dev'",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "server:start": "cd server && npm start",
+    "client:build": "cd client && npm run build",
+    "test": "echo \"No tests configured yet\""
+  },
+  "keywords": ["whatsapp", "bot", "builder", "api", "automation"],
+  "author": "",
+  "license": "ISC"
+}
+

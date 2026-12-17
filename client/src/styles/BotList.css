@@ -1,0 +1,160 @@
+.bot-list-page {
+  flex: 1;
+}
+
+.bot-list-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.bot-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 20px;
+}
+
+.bot-list-header h1 {
+  font-size: 28px;
+  color: var(--dark);
+}
+
+/* Empty State */
+.empty-state {
+  background: white;
+  padding: 60px 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.empty-state p {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Table */
+.bots-table {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.table-header {
+  display: grid;
+  grid-template-columns: 1fr 2fr 150px 100px 200px;
+  gap: 20px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-bottom: 1px solid var(--border-color);
+  font-weight: 700;
+  color: var(--dark);
+}
+
+.table-row {
+  display: grid;
+  grid-template-columns: 1fr 2fr 150px 100px 200px;
+  gap: 20px;
+  padding: 20px;
+  border-bottom: 1px solid var(--border-color);
+  align-items: center;
+  transition: background-color 0.3s;
+}
+
+.table-row:last-child {
+  border-bottom: none;
+}
+
+.table-row:hover {
+  background-color: #fafafa;
+}
+
+.col-name {
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.col-description {
+  color: #666;
+  font-size: 14px;
+  word-break: break-word;
+}
+
+.col-status {
+  text-align: center;
+}
+
+.col-responses {
+  text-align: center;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.col-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 1024px) {
+  .table-header,
+  .table-row {
+    grid-template-columns: 1fr;
+  }
+
+  .col-name::before {
+    content: 'Name: ';
+    font-weight: 700;
+    color: var(--dark);
+  }
+
+  .col-description::before {
+    content: 'Description: ';
+    font-weight: 700;
+    color: var(--dark);
+  }
+
+  .col-status::before {
+    content: 'Status: ';
+    font-weight: 700;
+    color: var(--dark);
+  }
+
+  .col-responses::before {
+    content: 'Responses: ';
+    font-weight: 700;
+    color: var(--dark);
+  }
+
+  .col-actions::before {
+    content: 'Actions: ';
+    font-weight: 700;
+    color: var(--dark);
+  }
+}
+
+@media (max-width: 768px) {
+  .bot-list-header {
+    flex-direction: column;
+  }
+
+  .bot-list-header h1 {
+    width: 100%;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .col-actions {
+    flex-direction: column;
+  }
+
+  .btn-small {
+    width: 100%;
+  }
+}
